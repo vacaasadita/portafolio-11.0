@@ -83,7 +83,7 @@
 .contanto__fijo--WhatsApp {
   position: fixed;
   bottom: 30vh;
-  left: 0;
+  right: 0;
   height: 45px;
   width: 45px;
   background-color: #fff;
@@ -132,4 +132,5 @@
 
 .contanto__fijo--WhatsApp:not(:hover) .fijo__WhatsApp--link {
   transition: opacity 0s ease;
+
 }
